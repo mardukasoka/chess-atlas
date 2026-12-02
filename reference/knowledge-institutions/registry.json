@@ -215,5 +215,21 @@
       "gameAssociation": "period and region overlap; explicit evidence required for direct connection"
     },
     "datePolicy": "Use ranges and distinguish traditional, attested and reconstructed dates; unknown stays null."
-  }
+  },
+  "relatedIntentions": [
+    {
+      "id": "human-history-ensemble",
+      "page": "human-history-ensemble.html",
+      "status": "design-intent",
+      "keywords": [
+        "archaeology",
+        "anthropology",
+        "hominin migration",
+        "civilisation simulation",
+        "climate ensembles",
+        "God's Eye",
+        "Evolu"
+      ]
+    }
+  ]
 }
