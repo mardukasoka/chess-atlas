@@ -1,0 +1,235 @@
+{
+  "id": "human-knowledge-atlas",
+  "status": "provisional",
+  "intent": "Permanent discovery point for comparative religious and philosophical history, libraries, archives, universities, scholars, manuscripts and transmission routes. Record foundation, operation, closure, evidence dates, location, institution type, scholar activity and contribution dates, work composition and surviving witnesses, provenance and confidence. Distinguish textual parallels from demonstrated transmission. Include Jewish, Christian, Islamic, Mandaean, Zoroastrian, Greek, Arabian, Indian and East Asian traditions. Link to chess chronology only where evidence supports it. Initial records are provisional; no invented holdings or affiliations. Institutions are primary timeline anchors across all historical games; scholars and texts are secondary linked records. Contextual contemporaneity is not evidence of transmission or affiliation.",
+  "institutions": [
+    {
+      "id": "nineveh",
+      "name": "Library of Ashurbanipal",
+      "location": "Iraq",
+      "period": "7th century BCE",
+      "type": "Royal library",
+      "texts": "Epic of Gilgamesh; Enuma Elish",
+      "scholars": "Ashurbanipal — royal patron, reign c. 668–631 BCE",
+      "sources": "British Museum, Ashurbanipal collection",
+      "page": "nineveh.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "British Museum, Ashurbanipal collection",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "alexandria",
+      "name": "Library and Mouseion of Alexandria",
+      "location": "Egypt",
+      "period": "Early 3rd century BCE; end disputed",
+      "type": "Library and scholarly institution",
+      "texts": "Callimachus, Pinakes (fragmentary); works of Eratosthenes (fragmentary)",
+      "scholars": "Callimachus (3rd century BCE), Eratosthenes (3rd century BCE) — bibliography and geography",
+      "sources": "Strabo, Geography 17.1.8; Athenaeus, Deipnosophistae",
+      "page": "alexandria.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "Strabo, Geography 17.1.8; Athenaeus, Deipnosophistae",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "pergamon",
+      "name": "Library of Pergamon",
+      "location": "Türkiye",
+      "period": "2nd century BCE; end uncertain",
+      "type": "Royal library",
+      "texts": "No securely reconstructed catalogue",
+      "scholars": "Crates of Mallus — grammar, 2nd century BCE; association requires verification",
+      "sources": "Strabo, Geography 13.4.2; Plutarch, Antony 58",
+      "page": "pergamon.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "Strabo, Geography 13.4.2; Plutarch, Antony 58",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "harran",
+      "name": "Harran scholarly traditions",
+      "location": "Türkiye",
+      "period": "Ancient cult centre; scholarly network attested in 9th century CE",
+      "type": "Religious and scholarly centre",
+      "texts": "Thabit ibn Qurra, mathematical and astronomical writings; local manuscript provenance uncertain",
+      "scholars": "Thabit ibn Qurra (826–901), mathematics and astronomy; later worked in Baghdad",
+      "sources": "Tamara Green, The City of the Moon God (1992)",
+      "page": "harran.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "Tamara Green, The City of the Moon God (1992)",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "taxila",
+      "name": "Taxila",
+      "location": "Pakistan",
+      "period": "Learning tradition in antiquity; precise institutional dates uncertain",
+      "type": "Distributed learning centre",
+      "texts": "No securely attributed institutional manuscript collection",
+      "scholars": "Traditional associations with Panini and Kautilya require verification",
+      "sources": "https://whc.unesco.org/en/list/139/",
+      "page": "taxila.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "https://whc.unesco.org/en/list/139/",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "nalanda",
+      "name": "Nalanda Mahavihara",
+      "location": "India",
+      "period": "5th–13th century CE",
+      "type": "Monastic higher learning",
+      "texts": "Xuanzang, Great Tang Records on the Western Regions (646; external account)",
+      "scholars": "Xuanzang (7th century), student; Shilabhadra (7th century), teacher",
+      "sources": "https://whc.unesco.org/en/list/1502/",
+      "page": "nalanda.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "https://whc.unesco.org/en/list/1502/",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "baghdad",
+      "name": "House of Wisdom, Baghdad",
+      "location": "Iraq",
+      "period": "Late 8th–9th century CE; closure uncertain",
+      "type": "Royal library; wider translation network distinct",
+      "texts": "Al-Khwarizmi, Algebra (c. 820); association with wider Abbasid patronage",
+      "scholars": "Al-Khwarizmi (9th century), algebra; Hunayn ibn Ishaq (9th century), translation; direct library affiliations not assumed",
+      "sources": "Dimitri Gutas, Greek Thought, Arabic Culture (1998)",
+      "page": "baghdad.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "Dimitri Gutas, Greek Thought, Arabic Culture (1998)",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "qarawiyyin",
+      "name": "Al-Qarawiyyin",
+      "location": "Morocco",
+      "period": "859 traditional mosque foundation; later teaching institution",
+      "type": "Surviving higher-learning institution",
+      "texts": "Collection inventory pending",
+      "scholars": "Scholar chronology pending",
+      "sources": "Institutional foundation and continuity require source audit",
+      "page": "qarawiyyin.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "Institutional foundation and continuity require source audit",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    },
+    {
+      "id": "bologna",
+      "name": "University of Bologna",
+      "location": "Italy",
+      "period": "1088 conventional foundation; continuing",
+      "type": "University",
+      "texts": "Early legal glosses; manuscript provenance pending",
+      "scholars": "Irnerius (early 12th century), Roman law",
+      "sources": "University of Bologna institutional history; source audit pending",
+      "page": "bologna.html",
+      "verification": "pending",
+      "evidence": {
+        "source": "University of Bologna institutional history; source audit pending",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
+    }
+  ],
+  "canonicalModel": {
+    "institution": [
+      "id",
+      "type",
+      "location",
+      "operationalPeriods",
+      "evidence"
+    ],
+    "scholar": [
+      "id",
+      "names",
+      "lifeDates",
+      "affiliations"
+    ],
+    "work": [
+      "id",
+      "authorIds",
+      "compositionRange",
+      "survivingWitnesses"
+    ],
+    "relationship": [
+      "subjectId",
+      "objectId",
+      "type",
+      "dateRange",
+      "evidence"
+    ],
+    "evidence": [
+      "source",
+      "locator",
+      "basisOfDating",
+      "confidence",
+      "verificationStatus"
+    ],
+    "timeline": {
+      "primary": "institution establishment, operation, closure and other documented institutional events",
+      "secondary": "scholar affiliations, works and contributions",
+      "gameAssociation": "period and region overlap; explicit evidence required for direct connection"
+    },
+    "datePolicy": "Use ranges and distinguish traditional, attested and reconstructed dates; unknown stays null."
+  },
+  "relatedIntentions": [
+    {
+      "id": "human-history-ensemble",
+      "page": "human-history-ensemble.html",
+      "status": "design-intent",
+      "keywords": [
+        "archaeology",
+        "anthropology",
+        "hominin migration",
+        "civilisation simulation",
+        "climate ensembles",
+        "God's Eye",
+        "Evolu"
+      ]
+    }
+  ]
+}
