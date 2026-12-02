@@ -1,7 +1,7 @@
 {
   "id": "human-knowledge-atlas",
   "status": "provisional",
-  "intent": "Permanent discovery point for comparative religious and philosophical history, libraries, archives, universities, scholars, manuscripts and transmission routes. Record foundation, operation, closure, evidence dates, location, institution type, scholar activity and contribution dates, work composition and surviving witnesses, provenance and confidence. Distinguish textual parallels from demonstrated transmission. Include Jewish, Christian, Islamic, Mandaean, Zoroastrian, Greek, Arabian, Indian and East Asian traditions. Link to chess chronology only where evidence supports it. Initial records are provisional; no invented holdings or affiliations.",
+  "intent": "Permanent discovery point for comparative religious and philosophical history, libraries, archives, universities, scholars, manuscripts and transmission routes. Record foundation, operation, closure, evidence dates, location, institution type, scholar activity and contribution dates, work composition and surviving witnesses, provenance and confidence. Distinguish textual parallels from demonstrated transmission. Include Jewish, Christian, Islamic, Mandaean, Zoroastrian, Greek, Arabian, Indian and East Asian traditions. Link to chess chronology only where evidence supports it. Initial records are provisional; no invented holdings or affiliations. Institutions are primary timeline anchors across all historical games; scholars and texts are secondary linked records. Contextual contemporaneity is not evidence of transmission or affiliation.",
   "institutions": [
     {
       "id": "nineveh",
@@ -13,7 +13,14 @@
       "scholars": "Ashurbanipal — royal patron, reign c. 668–631 BCE",
       "sources": "British Museum, Ashurbanipal collection",
       "page": "nineveh.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "British Museum, Ashurbanipal collection",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "alexandria",
@@ -25,7 +32,14 @@
       "scholars": "Callimachus (3rd century BCE), Eratosthenes (3rd century BCE) — bibliography and geography",
       "sources": "Strabo, Geography 17.1.8; Athenaeus, Deipnosophistae",
       "page": "alexandria.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "Strabo, Geography 17.1.8; Athenaeus, Deipnosophistae",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "pergamon",
@@ -37,7 +51,14 @@
       "scholars": "Crates of Mallus — grammar, 2nd century BCE; association requires verification",
       "sources": "Strabo, Geography 13.4.2; Plutarch, Antony 58",
       "page": "pergamon.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "Strabo, Geography 13.4.2; Plutarch, Antony 58",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "harran",
@@ -49,7 +70,14 @@
       "scholars": "Thabit ibn Qurra (826–901), mathematics and astronomy; later worked in Baghdad",
       "sources": "Tamara Green, The City of the Moon God (1992)",
       "page": "harran.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "Tamara Green, The City of the Moon God (1992)",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "taxila",
@@ -61,7 +89,14 @@
       "scholars": "Traditional associations with Panini and Kautilya require verification",
       "sources": "https://whc.unesco.org/en/list/139/",
       "page": "taxila.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "https://whc.unesco.org/en/list/139/",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "nalanda",
@@ -73,7 +108,14 @@
       "scholars": "Xuanzang (7th century), student; Shilabhadra (7th century), teacher",
       "sources": "https://whc.unesco.org/en/list/1502/",
       "page": "nalanda.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "https://whc.unesco.org/en/list/1502/",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "baghdad",
@@ -85,7 +127,14 @@
       "scholars": "Al-Khwarizmi (9th century), algebra; Hunayn ibn Ishaq (9th century), translation; direct library affiliations not assumed",
       "sources": "Dimitri Gutas, Greek Thought, Arabic Culture (1998)",
       "page": "baghdad.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "Dimitri Gutas, Greek Thought, Arabic Culture (1998)",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "qarawiyyin",
@@ -97,7 +146,14 @@
       "scholars": "Scholar chronology pending",
       "sources": "Institutional foundation and continuity require source audit",
       "page": "qarawiyyin.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "Institutional foundation and continuity require source audit",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     },
     {
       "id": "bologna",
@@ -109,7 +165,55 @@
       "scholars": "Irnerius (early 12th century), Roman law",
       "sources": "University of Bologna institutional history; source audit pending",
       "page": "bologna.html",
-      "verification": "pending"
+      "verification": "pending",
+      "evidence": {
+        "source": "University of Bologna institutional history; source audit pending",
+        "locator": null,
+        "basisOfDating": "Not yet audited",
+        "confidence": "unassessed",
+        "verificationStatus": "pending"
+      }
     }
-  ]
+  ],
+  "canonicalModel": {
+    "institution": [
+      "id",
+      "type",
+      "location",
+      "operationalPeriods",
+      "evidence"
+    ],
+    "scholar": [
+      "id",
+      "names",
+      "lifeDates",
+      "affiliations"
+    ],
+    "work": [
+      "id",
+      "authorIds",
+      "compositionRange",
+      "survivingWitnesses"
+    ],
+    "relationship": [
+      "subjectId",
+      "objectId",
+      "type",
+      "dateRange",
+      "evidence"
+    ],
+    "evidence": [
+      "source",
+      "locator",
+      "basisOfDating",
+      "confidence",
+      "verificationStatus"
+    ],
+    "timeline": {
+      "primary": "institution establishment, operation, closure and other documented institutional events",
+      "secondary": "scholar affiliations, works and contributions",
+      "gameAssociation": "period and region overlap; explicit evidence required for direct connection"
+    },
+    "datePolicy": "Use ranges and distinguish traditional, attested and reconstructed dates; unknown stays null."
+  }
 }
