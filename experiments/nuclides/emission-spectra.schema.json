@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Atlas atomic emission line v1 (proposed)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "schema", "atomicNumber", "massNumber", "ionCharge", "transitionId", "upper", "lower", "medium", "kind", "wavelengthNm", "displayValue", "unit", "uncertaintyNm", "source", "synthetic"],
+  "properties": {
+    "id": {"type":"string","minLength":1},
+    "schema": {"const":"atlas.atomic-emission-line.v1"},
+    "atomicNumber": {"type":"integer","minimum":1,"maximum":118},
+    "massNumber": {"type":["integer","null"],"minimum":1,"description":"Null denotes elemental or unqualified source data; never infer an isotope."},
+    "ionCharge": {"type":"integer","minimum":0},
+    "transitionId": {"type":"string","minLength":1},
+    "upper": {"type":"integer","minimum":2},
+    "lower": {"type":"integer","minimum":1},
+    "medium": {"enum":["air","vacuum"]},
+    "kind": {"enum":["observed","ritz","tabulated","model"]},
+    "wavelengthNm": {"type":"number","exclusiveMinimum":0},
+    "displayValue": {"type":"string","pattern":"^[0-9]+(\\.[0-9]+)?$"},
+    "unit": {"const":"nm"},
+    "uncertaintyNm": {"type":["number","null"],"exclusiveMinimum":0,"description":"Null means not available at this reference precision."},
+    "source": {"type":"string","minLength":1},
+    "synthetic": {"type":"boolean"}
+  }
+}
